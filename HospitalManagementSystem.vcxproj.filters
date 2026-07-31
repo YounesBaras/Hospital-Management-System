@@ -77,6 +77,9 @@
     <ClInclude Include="Menus\ScreenHeader.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Utils\StringLib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />
