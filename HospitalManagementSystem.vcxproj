@@ -129,6 +129,30 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Managers\AppointmentManager.h" />
+    <ClInclude Include="Classes\Appointment.h" />
+    <ClInclude Include="Classes\Doctor.h" />
+    <ClInclude Include="Classes\User.h" />
+    <ClInclude Include="Classes\Patient.h" />
+    <ClInclude Include="Classes\MedicalRecord.h" />
+    <ClInclude Include="Classes\Medicine.h" />
+    <ClInclude Include="Classes\Invoice.h" />
+    <ClInclude Include="Classes\Employee.h" />
+    <ClInclude Include="Managers\DoctorManager.h" />
+    <ClInclude Include="Menus\AdminMenu.h" />
+    <ClInclude Include="Menus\DoctorMenu.h" />
+    <ClInclude Include="Menus\LoginMenu.h" />
+    <ClInclude Include="Menus\MainMenu.h" />
+    <ClInclude Include="Menus\PharmacyMenu.h" />
+    <ClInclude Include="Menus\ReceptionMenu.h" />
+    <ClInclude Include="Managers\PatientManager.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Database\doctors.txt" />
+    <Text Include="Database\patients.txt" />
+    <Text Include="Database\users.txt" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
