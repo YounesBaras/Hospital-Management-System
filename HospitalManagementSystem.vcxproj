@@ -147,6 +147,7 @@
     <ClInclude Include="Menus\PharmacyMenu.h" />
     <ClInclude Include="Menus\ReceptionMenu.h" />
     <ClInclude Include="Managers\PatientManager.h" />
+    <ClInclude Include="Person.h" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />
