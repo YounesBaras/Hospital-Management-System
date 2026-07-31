@@ -71,7 +71,10 @@
     <ClInclude Include="Managers\AppointmentManager.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Person.h">
+    <ClInclude Include="Classes\Person.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\ScreenHeader.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

@@ -1,11 +1,12 @@
 #include <iostream>
+#include "Menus/MainMenu.h"
 
 using namespace std;
 
 
 int main() {
 
-	cout << "Hello World";
+	MainMenu::showMainMenu();
 
 	return 0;
 }
