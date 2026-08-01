@@ -6,6 +6,7 @@
 #include "..\Utils\InputValidateLib.h"
 
 #include "AdminMenu.h"
+#include "DoctorMenu.h"
 
 using namespace std;
 
@@ -16,7 +17,7 @@ class LoginScreen : protected ScreenHeader
 	}
 
 	static void _showDoctorMenuScreen() {
-		cout << "Doctor menu will be here...\n";
+		DoctorMenu::showDoctorMenu();
 	}
 
 	static void _showPatientMenuScreen() {
