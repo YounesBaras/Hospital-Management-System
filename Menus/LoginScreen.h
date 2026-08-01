@@ -5,10 +5,24 @@
 #include "..\global.h"
 #include "..\Utils\InputValidateLib.h"
 
+#include "AdminMenu.h"
+
 using namespace std;
 
 class LoginScreen : protected ScreenHeader
 {
+	static void _showAdminMenuScreen() {
+		AdminMenu::showAdminMenu();
+	}
+
+	static void _showDoctorMenuScreen() {
+		cout << "Doctor menu will be here...\n";
+	}
+
+	static void _showPatientMenuScreen() {
+		cout << "Patient menu will be here...\n";
+	}
+
 	static bool _login() {
 		short trials = 3;
 		bool isFailed = false;
@@ -37,9 +51,24 @@ class LoginScreen : protected ScreenHeader
 			isFailed = currentUser.isEmpty();
 
 		} while (isFailed);
+		
+		system("cls");
+		switch (currentUser.role()) {
+		case enRole::Admin: {
+			_showAdminMenuScreen();
+			break;
+		}
 
-		cout << "\nYou loged in successfully\n";
-		return true;
+		case enRole::Doctor: {
+			_showDoctorMenuScreen();
+			break;
+		}
+		case enRole::Patient: {
+			_showPatientMenuScreen();
+			break;
+		}
+		}
+
 	}
 
 public:
