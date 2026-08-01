@@ -14,7 +14,7 @@ class AdminMenu : protected ScreenHeader
 
 	static void printAdminMenu() {
 		cout << "\t\t\t\t\t======================================\n";
-		cout << "\t\t\t\t\t            Admin Menu\n";
+		cout << "\t\t\t\t\t            ADMIN MENU\n";
 		cout << "\t\t\t\t\t======================================\n";
 		cout << "\t\t\t\t\t   [1]  Patient Management\n";
 		cout << "\t\t\t\t\t   [2]  Doctor Management\n";

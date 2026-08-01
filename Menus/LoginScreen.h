@@ -20,10 +20,6 @@ class LoginScreen : protected ScreenHeader
 		DoctorMenu::showDoctorMenu();
 	}
 
-	static void _showPatientMenuScreen() {
-		cout << "Patient menu will be here...\n";
-	}
-
 	static bool _login() {
 		short trials = 3;
 		bool isFailed = false;
@@ -64,8 +60,8 @@ class LoginScreen : protected ScreenHeader
 			_showDoctorMenuScreen();
 			break;
 		}
-		case enRole::Patient: {
-			_showPatientMenuScreen();
+		case enRole::Reception: {
+			
 			break;
 		}
 		}
