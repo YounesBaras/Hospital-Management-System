@@ -15,7 +15,7 @@ namespace StringLib {
 		string sWord = "";
 
 		while ((pos = text.find(delim)) != string::npos) {
-			sWord += text.substr(0, pos);
+			sWord = text.substr(0, pos);
 
 			vStrings.push_back(sWord);
 

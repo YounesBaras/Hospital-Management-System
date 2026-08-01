@@ -130,6 +130,7 @@
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="global.h" />
     <ClInclude Include="Managers\AppointmentManager.h" />
     <ClInclude Include="Classes\Appointment.h" />
     <ClInclude Include="Classes\Doctor.h" />

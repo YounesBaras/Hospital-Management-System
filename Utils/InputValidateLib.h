@@ -98,6 +98,11 @@ namespace InputValidate {
 		return number;
 	}
 
-
+	string readString(string message = "") {
+		string text;
+		cout << message;
+		cin >> text;
+		return text;
+	}
 
 }

@@ -9,6 +9,7 @@
 using namespace std;
 
 enum class enRole {Empty, Admin, Doctor, Patient};
+const string usersFileName = "Database/users.txt";
 
 class User : public Person
 {
@@ -31,6 +32,8 @@ class User : public Person
 		line += to_string((short)user._role) + seperator;
 		line += user._username + seperator;
 		line += user._password;
+
+		return line;
 	}
 
 	static User _convertDataLineToUser(const string& line, string seperator = "#//#") {
@@ -38,7 +41,7 @@ class User : public Person
 		return User(Update, stoi(vData[0]), vData[1], vData[2], vData[3], (enRole)stoi(vData[4]), vData[5], vData[6]);
 	}
 
-	static vector <User> _loadUsersFromFile(string fileName = "users.txt") {
+	static vector <User> _loadUsersFromFile(string fileName = usersFileName) {
 		fstream file;
 		file.open(fileName, ios::in);
 
@@ -61,9 +64,9 @@ class User : public Person
 		return vUsers;
 	}
 
-	static void _overwriteUsersInFile(vector <User>& vUsers, string fileName) {
+	static void _overwriteUsersInFile(vector <User>& vUsers) {
 		fstream file;
-		file.open(fileName, ios::out);
+		file.open(usersFileName, ios::out);
 
 		if (file.is_open()) {
 
@@ -80,7 +83,6 @@ class User : public Person
 	}
 
 public:
-
 	User(enMode mode, int id, string firstName, string lastName, string phone, enRole role, string username, string password)
 		: Person(id, firstName, lastName, phone) {
 		_mode = mode;
@@ -110,7 +112,7 @@ public:
 	}
 
 	static User find(const string& username) {
-		vector vUsers = _loadUsersFromFile();
+		vector <User> vUsers = _loadUsersFromFile();
 
 		for (User& u : vUsers) {
 			if (u._username == username)
