@@ -53,7 +53,7 @@
     <ClInclude Include="Menus\DoctorMenu.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Menus\LoginMenu.h">
+    <ClInclude Include="Menus\LoginScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Menus\PharmacyMenu.h">

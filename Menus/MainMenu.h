@@ -1,6 +1,9 @@
 #pragma once
 #include <iostream>
+
 #include "ScreenHeader.h"
+#include "LoginScreen.h"
+
 #include "../Utils/InputValidateLib.h"
 
 using namespace std;
@@ -19,7 +22,7 @@ class MainMenu : protected ScreenHeader
 	}
 
 	static void _showLoginScreen() {
-		cout << "Login Screen Will Be Here...";
+		LoginScreen::showLoginScreen();
 	}
 
 	static enMainMenuOption _readMainMenuOption() {

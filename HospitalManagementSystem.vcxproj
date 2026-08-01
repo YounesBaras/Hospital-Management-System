@@ -142,7 +142,7 @@
     <ClInclude Include="Managers\DoctorManager.h" />
     <ClInclude Include="Menus\AdminMenu.h" />
     <ClInclude Include="Menus\DoctorMenu.h" />
-    <ClInclude Include="Menus\LoginMenu.h" />
+    <ClInclude Include="Menus\LoginScreen.h" />
     <ClInclude Include="Menus\MainMenu.h" />
     <ClInclude Include="Menus\PharmacyMenu.h" />
     <ClInclude Include="Menus\ReceptionMenu.h" />
