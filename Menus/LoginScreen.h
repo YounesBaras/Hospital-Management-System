@@ -7,6 +7,8 @@
 
 #include "AdminMenu.h"
 #include "DoctorMenu.h"
+#include "ReceptionMenu.h"
+#include "PharmacyMenu.h"
 
 using namespace std;
 
@@ -18,6 +20,14 @@ class LoginScreen : protected ScreenHeader
 
 	static void _showDoctorMenuScreen() {
 		DoctorMenu::showDoctorMenu();
+	}
+
+	static void _showReceptionMenu() {
+		ReceptionMenu::showReceptionMenu();
+	}
+
+	static void _showPharmacyMenu() {
+		PharmacyMenu::showPharmacyMenu();
 	}
 
 	static bool _login() {
@@ -60,10 +70,15 @@ class LoginScreen : protected ScreenHeader
 			_showDoctorMenuScreen();
 			break;
 		}
-		case enRole::Reception: {
-			
+		case enRole::Receptionist: {
+			_showReceptionMenu();
 			break;
 		}
+		case enRole::Pharmacist: {
+			_showPharmacyMenu();
+			break;
+		}
+		
 		}
 
 	}

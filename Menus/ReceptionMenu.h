@@ -76,7 +76,7 @@ public:
 	static void showReceptionMenu() {
 		while (true) {
 			system("cls");
-			drawScreenHeader("    Reception Menu");
+			drawScreenHeader("   Reception Menu");
 			_printReceptionMenu();
 
 			enReceptionMenuOptions option = _readMenuOption();
