@@ -141,6 +141,7 @@
     <ClInclude Include="Classes\Invoice.h" />
     <ClInclude Include="Classes\Employee.h" />
     <ClInclude Include="Managers\DoctorManager.h" />
+    <ClInclude Include="Menus\AccountantMenu.h" />
     <ClInclude Include="Menus\AdminMenu.h" />
     <ClInclude Include="Menus\DoctorMenu.h" />
     <ClInclude Include="Menus\LoginScreen.h" />

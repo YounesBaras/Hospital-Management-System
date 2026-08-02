@@ -9,6 +9,7 @@
 #include "DoctorMenu.h"
 #include "ReceptionMenu.h"
 #include "PharmacyMenu.h"
+#include "AccountantMenu.h"
 
 using namespace std;
 
@@ -78,9 +79,13 @@ class LoginScreen : protected ScreenHeader
 			_showPharmacyMenu();
 			break;
 		}
-		
+		case enRole::Accountant: {
+			AccountantMenu::showAccountantMenu();
+			break;
 		}
 
+		}
+		currentUser = User::find("");
 	}
 
 public:

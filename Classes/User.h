@@ -8,7 +8,7 @@
 
 using namespace std;
 
-enum class enRole {Empty, Admin, Doctor, Receptionist, Pharmacist};
+enum class enRole {Empty, Admin, Doctor, Receptionist, Pharmacist, Accountant};
 const string usersFileName = "Database/users.txt";
 
 class User : public Person
