@@ -113,6 +113,9 @@
     <ClInclude Include="Menus\ReportsMenu.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Managers\UsersManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />

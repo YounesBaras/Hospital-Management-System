@@ -1,4 +1,5 @@
 #pragma once
 #include "Classes/User.h"
+#include "Managers/UsersManager.h"
 
-User currentUser = User::find("");
+User currentUser = UsersManager::find("");

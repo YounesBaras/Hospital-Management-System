@@ -1,6 +1,7 @@
 #pragma once
 #include <iostream>
 #include "../Classes/User.h"
+#include "..\Managers\UsersManager.h"
 #include "ScreenHeader.h"
 #include "..\global.h"
 #include "..\Utils\InputValidateLib.h"
@@ -15,68 +16,24 @@ using namespace std;
 
 class LoginScreen : protected ScreenHeader
 {
-	static void _showAdminMenuScreen() {
-		AdminMenu::showAdminMenu();
-	}
-
-	static void _showDoctorMenuScreen() {
-		DoctorMenu::showDoctorMenu();
-	}
-
-	static void _showReceptionMenu() {
-		ReceptionMenu::showReceptionMenu();
-	}
-
-	static void _showPharmacyMenu() {
-		PharmacyMenu::showPharmacyMenu();
-	}
-
-	static bool _login() {
-		short trials = 3;
-		bool isFailed = false;
-
-		string username;
-		string password;
-
-		do {
-
-			if (isFailed) {
-				cout << "\n\t\t\t\t\tInvalid Username/Password\n";
-				trials--;
-				cout << "\t\t\t\t\tYou have " << trials << " attempts remaining\n";
-				if (trials == 0) {
-					cout << "\n\t\t\t\t\tYou have exceeded the maximum number of\n " 
-						<< "\t\t\t\t\tlogin attempts, please try again later\n";
-					return false;
-				}
-			}
-
-			username = InputValidate::readString("\n\t\t\t\t\tEnter Username: ");
-			password = InputValidate::readString("\t\t\t\t\tEnter Password: ");
-
-			currentUser = User::find(username, password);
-
-			isFailed = currentUser.isEmpty();
-
-		} while (isFailed);
-		
+	static void _redirectUser() {
 		system("cls");
 		switch (currentUser.role()) {
 		case enRole::Admin: {
-			_showAdminMenuScreen();
+			AdminMenu::showAdminMenu();
 			break;
 		}
 
 		case enRole::Doctor: {
-			_showDoctorMenuScreen();
+			DoctorMenu::showDoctorMenu();
 			break;
 		}
 		case enRole::Receptionist: {
-			_showReceptionMenu();
+			ReceptionMenu::showReceptionMenu();
 			break;
 		}
 		case enRole::Pharmacist: {
-			_showPharmacyMenu();
+			PharmacistMenu::showPharmacyMenu();
 			break;
 		}
 		case enRole::Accountant: {
@@ -85,7 +42,38 @@ class LoginScreen : protected ScreenHeader
 		}
 
 		}
-		currentUser = User::find("");
+		currentUser = UsersManager::find("");
+	}
+
+	static bool _login()
+	{
+		const short MaxTrials = 3;
+		short trials = MaxTrials;
+
+		while (trials > 0)
+		{
+			string username = InputValidate::readString("\n\t\t\t\t\tEnter Username: ");
+
+			string password = InputValidate::readString("\t\t\t\t\tEnter Password: ");
+
+
+			currentUser = UsersManager::find(username, password);
+
+
+			if (!currentUser.isEmpty())
+				return true;
+
+
+			trials--;
+
+			cout << "\n\t\t\t\t\tInvalid Username/Password\n";
+			cout << "\t\t\t\t\tYou have " << trials << " attempts remaining\n";
+		}
+
+
+		cout << "\n\t\t\t\t\tYou have exceeded the maximum number of login attempts\n";
+
+		return false;
 	}
 
 public:
@@ -93,7 +81,11 @@ public:
 	static bool showLoginScreen() {
 		drawScreenHeader("    Login Screen");
 		
-		return _login();
+		if (_login()) {
+			_redirectUser();
+			return true;
+		}
+		return false;
 	}
 
 };
