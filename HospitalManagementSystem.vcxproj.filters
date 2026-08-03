@@ -92,6 +92,9 @@
     <ClInclude Include="Menus\PatientMenu.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Menus\DoctorManagementMenu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />

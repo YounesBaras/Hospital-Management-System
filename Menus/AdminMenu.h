@@ -5,6 +5,7 @@
 
 #include "AppointmentsMenu.h"
 #include "PatientMenu.h"
+#include "DoctorManagementMenu.h"
 
 using namespace std;
 
@@ -38,7 +39,7 @@ class AdminMenu : protected ScreenHeader
 	}
 
 	static void _showDoctorManagementScreen() {
-		cout << "Doctor Management Screen will be here...\n";
+		DoctorManagementMenu::showDoctorManagementMenu();
 	}
 
 	static void _showAppointmentManagementScreen() {
