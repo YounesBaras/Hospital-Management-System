@@ -1,0 +1,87 @@
+#pragma once
+#include <iostream>
+#include "ScreenHeader.h"
+#include "..\Utils\InputValidateLib.h"
+
+using namespace std;
+
+class PatientMenu : protected ScreenHeader
+{
+	enum class enPatientMenuOptions { Add = 1, Search, View, Update, Delete, Back };
+	static void _printPatientMenu() {
+		cout << "\t\t\t\t\t======================================\n";
+		cout << "\t\t\t\t\t             PATIENT MENU\n";
+		cout << "\t\t\t\t\t======================================\n";
+		cout << "\t\t\t\t\t   [1] Add Patient\n";
+		cout << "\t\t\t\t\t   [2] Search Patient\n";
+		cout << "\t\t\t\t\t   [3] View Patient\n";
+		cout << "\t\t\t\t\t   [4] Update Patient\n";
+		cout << "\t\t\t\t\t   [5] Delete Patient\n";
+		cout << "\t\t\t\t\t   [6] Back\n";
+		cout << "\t\t\t\t\t======================================\n";
+	}
+
+	static void _showAddPatientScreen() {
+		cout << "Add patient screen will be here...\n";
+	}
+	static void _showSearchPatientScreen() {
+		cout << "Search patient screen will be here...\n";
+	}
+	static void _showViewPatientScreen() {
+		cout << "View patient screen will be here...\n";
+	}
+	static void _showUpdatePatientScreen() {
+		cout << "Update patient screen will be here...\n";
+	}
+	static void _showDeletePatientScreen() {
+		cout << "Delete patient screen will be here...\n";
+	}
+
+	static enPatientMenuOptions _readMenuOption() {
+		cout << "\t\t\t\t\tChoose [1-6]: ";
+		return (enPatientMenuOptions)InputValidate::readShortNumberBetween(1, 6);
+	}
+
+	static void _performPatientMenuOption(const enPatientMenuOptions& option) {
+		system("cls");
+		switch (option) {
+		case enPatientMenuOptions::Add:
+			_showAddPatientScreen();
+			break;
+		case enPatientMenuOptions::Search:
+			_showSearchPatientScreen();
+			break;
+		case enPatientMenuOptions::View:
+			_showViewPatientScreen();
+			break;
+		case enPatientMenuOptions::Update:
+			_showUpdatePatientScreen();
+			break;
+		case enPatientMenuOptions::Delete:
+			_showDeletePatientScreen();
+			break;
+		}
+	}
+
+public:
+
+	static void showPatientMenu() {
+		while (true) {
+			system("cls");
+			drawScreenHeader("   Patient Menu");
+			_printPatientMenu();
+
+			enPatientMenuOptions option = _readMenuOption();
+
+			if (option == enPatientMenuOptions::Back)
+				break;
+
+			_performPatientMenuOption(option);
+
+			cout << "\n\t\t\t\t    Press any key to go back to Patient Menu...";
+			system("pause>0");
+		}
+	}
+
+};
+

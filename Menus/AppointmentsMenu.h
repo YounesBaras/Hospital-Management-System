@@ -81,7 +81,8 @@ public:
 
 			_performAppointmentsMenuOption(option);
 			
-			system("pause");
+			cout << "\n\t\t\t\t    Press any key to go back to Appointments Menu...";
+			system("pause>0");
 		}
 	}
 

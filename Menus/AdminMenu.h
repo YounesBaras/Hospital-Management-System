@@ -2,7 +2,9 @@
 #include <iostream>
 #include "ScreenHeader.h"
 #include "..\Utils\InputValidateLib.h"
+
 #include "AppointmentsMenu.h"
+#include "PatientMenu.h"
 
 using namespace std;
 
@@ -32,7 +34,7 @@ class AdminMenu : protected ScreenHeader
 	}
 
 	static void _showPatientManagementScreen() {
-		cout << "Patient Management Screen will be here...\n";
+		PatientMenu::showPatientMenu();
 	}
 
 	static void _showDoctorManagementScreen() {
