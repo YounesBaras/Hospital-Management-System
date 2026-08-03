@@ -11,6 +11,7 @@
 #include "PharmacyMenu.h"
 #include "BillingMenu.h"
 #include "EmployeesMenu.h"
+#include "ReportsMenu.h"
 
 using namespace std;
 
@@ -72,7 +73,7 @@ class AdminMenu : protected ScreenHeader
 	}
 
 	static void _showReportsScreen() {
-		cout << "Reports Screen will be here...\n";
+		ReportsMenu::showReportsMenu();
 	}
 
 	static enAdminMenuOptions _readMenuOption() {
