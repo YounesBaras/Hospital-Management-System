@@ -152,6 +152,7 @@
     <ClInclude Include="Menus\MedicalRecordsMenu.h" />
     <ClInclude Include="Menus\PatientMenu.h" />
     <ClInclude Include="Menus\PharmacistMenu.h" />
+    <ClInclude Include="Menus\PharmacyMenu.h" />
     <ClInclude Include="Menus\ReceptionMenu.h" />
     <ClInclude Include="Managers\PatientManager.h" />
     <ClInclude Include="Classes\Person.h" />

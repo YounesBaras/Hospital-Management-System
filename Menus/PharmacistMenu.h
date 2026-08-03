@@ -5,9 +5,9 @@
 
 using namespace std;
 
-class PharmacyMenu : protected ScreenHeader
+class PharmacistMenu : protected ScreenHeader
 {
-	enum class enPharmacyMenuOptions {ViewPre = 1, SellMed = 2, ManageMed = 3, CheckStock = 4, Logout = 5};
+	enum class enPharmacistMenuOptions {ViewPre = 1, SellMed = 2, ManageMed = 3, CheckStock = 4, Logout = 5};
 
 	static void _printPharmacyMenu() {
 		cout << "\t\t\t\t\t======================================\n";
@@ -38,24 +38,24 @@ class PharmacyMenu : protected ScreenHeader
 		cout << "Check stock screen will be here...\n";
 	}
 
-	static enPharmacyMenuOptions _readMenuOption() {
+	static enPharmacistMenuOptions _readMenuOption() {
 		cout << "\t\t\t\t\tChoose [1-5]: ";
-		return (enPharmacyMenuOptions)InputValidate::readShortNumberBetween(1, 5);
+		return (enPharmacistMenuOptions)InputValidate::readShortNumberBetween(1, 5);
 	}
 
-	static void _performPharmacyMenuOption(const enPharmacyMenuOptions& option) {
+	static void _performPharmacyMenuOption(const enPharmacistMenuOptions& option) {
 		system("cls");
 		switch (option) {
-		case enPharmacyMenuOptions::ViewPre:
+		case enPharmacistMenuOptions::ViewPre:
 			_showViewPrescriptionsScreen();
 			break;
-		case enPharmacyMenuOptions::SellMed:
+		case enPharmacistMenuOptions::SellMed:
 			_showSellMedicineScreen();
 			break;
-		case enPharmacyMenuOptions::ManageMed:
+		case enPharmacistMenuOptions::ManageMed:
 			_showManageMedicinesScreen();
 			break;
-		case enPharmacyMenuOptions::CheckStock:
+		case enPharmacistMenuOptions::CheckStock:
 			_showCheckStockScreen();
 			break;
 		}
@@ -69,9 +69,9 @@ public:
 			drawScreenHeader("   Pharmacy Menu");
 			_printPharmacyMenu();
 
-			enPharmacyMenuOptions option = _readMenuOption();
+			enPharmacistMenuOptions option = _readMenuOption();
 
-			if (option == enPharmacyMenuOptions::Logout)
+			if (option == enPharmacistMenuOptions::Logout)
 				break;
 
 			_performPharmacyMenuOption(option);

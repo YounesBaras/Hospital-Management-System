@@ -8,6 +8,7 @@
 #include "DoctorManagementMenu.h"
 #include "MedicalRecordsMenu.h"
 #include "LaboratoryMenu.h"
+#include "PharmacyMenu.h"
 
 using namespace std;
 
@@ -57,7 +58,7 @@ class AdminMenu : protected ScreenHeader
 	}
 
 	static void _showPharmacyScreen() {
-		cout << "Pharmacy Screen will be here...\n";
+		PharmacyMenu::showPharmacyMenu();
 	}
 
 	static void _showBillingScreen() {
