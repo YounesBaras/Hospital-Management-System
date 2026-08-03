@@ -56,7 +56,7 @@
     <ClInclude Include="Menus\LoginScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Menus\PharmacyMenu.h">
+    <ClInclude Include="Menus\PharmacistMenu.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Menus\ReceptionMenu.h">
@@ -84,6 +84,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Menus\AccountantMenu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AppointmentsMenu.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

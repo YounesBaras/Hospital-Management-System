@@ -2,6 +2,7 @@
 #include <iostream>
 #include "ScreenHeader.h"
 #include "..\Utils\InputValidateLib.h"
+#include "AppointmentsMenu.h"
 
 using namespace std;
 
@@ -12,9 +13,9 @@ class AdminMenu : protected ScreenHeader
 		Pharmacy = 6, Billing = 7, Employees = 8, Reports = 9, Logout = 10
 	};
 
-	static void printAdminMenu() {
+	static void _printAdminMenu() {
 		cout << "\t\t\t\t\t======================================\n";
-		cout << "\t\t\t\t\t            ADMIN MENU\n";
+		cout << "\t\t\t\t\t              ADMIN MENU\n";
 		cout << "\t\t\t\t\t======================================\n";
 		cout << "\t\t\t\t\t   [1]  Patient Management\n";
 		cout << "\t\t\t\t\t   [2]  Doctor Management\n";
@@ -39,7 +40,7 @@ class AdminMenu : protected ScreenHeader
 	}
 
 	static void _showAppointmentManagementScreen() {
-		cout << "Appointment Management Screen will be here...\n";
+		AppointmentsMenu::showAppointmentsMenu();
 	}
 
 	static void _showMedicalRecordsScreen() {
@@ -112,8 +113,8 @@ public:
 	static void showAdminMenu() {
 		while (true) {
 			system("cls");
-			drawScreenHeader("\tAdmin Menu");
-			printAdminMenu();
+			drawScreenHeader("    Admin Menu");
+			_printAdminMenu();
 
 			enAdminMenuOptions option = _readMenuOption();
 			if (option == enAdminMenuOptions::Logout)
@@ -121,7 +122,6 @@ public:
 
 			_performAdminMenuOption(option);
 
-			system("pause");
 		}
 	}
 

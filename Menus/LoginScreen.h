@@ -8,7 +8,7 @@
 #include "AdminMenu.h"
 #include "DoctorMenu.h"
 #include "ReceptionMenu.h"
-#include "PharmacyMenu.h"
+#include "PharmacistMenu.h"
 #include "AccountantMenu.h"
 
 using namespace std;
