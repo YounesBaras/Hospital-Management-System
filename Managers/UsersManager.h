@@ -25,7 +25,7 @@ class UsersManager
 
 	static User _convertDataLineToUser(const string& line, string seperator = "#//#") {
 		vector <string> vData = StringLib::split(line, seperator);
-		return User(User::Update, stoi(vData[0]), vData[1], vData[2], vData[3], (enRole)stoi(vData[4]), vData[5], vData[6]);
+		return User(User::UpdateMode, stoi(vData[0]), vData[1], vData[2], vData[3], (enRole)stoi(vData[4]), vData[5], vData[6]);
 	}
 
 	static vector <User> _loadUsersFromFile(string fileName = usersFileName) {
@@ -65,8 +65,51 @@ class UsersManager
 		}
 	}
 
+	static void _addUserDataLineToFile(string dataLine, string fileName = usersFileName) {
+		fstream file;
+		file.open(fileName, ios::app);
+
+		if (file.is_open()) {
+
+			file << dataLine << endl;
+
+			file.close();
+		}
+		else
+			cout << "\nFAILED TO OPEN \"" << fileName << "\" FILE";
+	}
+
+	static void _addNewUser(User& user) {
+		_addUserDataLineToFile(_convertUserToDataLine(user));
+	}
+
+	static void _update(User& user) {
+		vector <User> vUsers = _loadUsersFromFile();
+
+		for (User& u : vUsers) {
+			if (u.username() == user.username()) {
+				u = user;
+				break;
+			}
+		}
+		_overwriteUsersInFile(vUsers);
+	}
+
 	static User _getEmptyUserObject() {
-		return User(User::Empty, 0, "", "", "", enRole::Empty, "", "");
+		return User(User::EmptyMode, 0, "", "", "", enRole::Empty, "", "");
+	}
+
+	static int _getFirstAvaiableId() {
+		const vector <User> vUsers = _loadUsersFromFile();
+
+		int maxId = 0;
+
+		for (const User& u : vUsers) {
+			if (u.id() > maxId)
+				maxId = u.id();
+		}
+
+		return maxId;
 	}
 
 public:
@@ -99,6 +142,36 @@ public:
 		}
 
 		return false;
+	}
+
+	enum class enSaveResult {FailedEmptyObj, FailedUserExists, Succeeded};
+
+	static enSaveResult save(User& user) {
+		switch (user.mode()) {
+		case User::EmptyMode:
+			return enSaveResult::FailedEmptyObj;
+
+		case User::AddNewMode: {
+
+			if (isUserExists(user.username()))
+				return enSaveResult::FailedUserExists;
+
+			_addNewUser(user);
+			user.setMode(User::UpdateMode);
+			return enSaveResult::Succeeded;
+		}
+
+		case User::UpdateMode: {
+			_update(user);
+			return enSaveResult::Succeeded;
+		}
+
+		}
+
+	}
+
+	static User getAddNewUserObject() {
+		return User(User::AddNewMode, _getFirstAvaiableId(), "", "", "", (enRole::Empty), "", "");
 	}
 
 };

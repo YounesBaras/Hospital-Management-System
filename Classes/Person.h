@@ -19,11 +19,11 @@ public:
 		_phone = phone;
 	}
 
-	int id() {
+	int id() const{
 		return _id;
 	}
 
-	string firstName() {
+	string firstName() const{
 		return _firstName;
 	}
 
@@ -31,7 +31,7 @@ public:
 		_firstName = firstName;
 	}
 
-	string lastName() {
+	string lastName() const{
 		return _lastName;
 	}
 
@@ -39,11 +39,11 @@ public:
 		_lastName = lastName;
 	}
 
-	string fullName() {
+	string fullName() const{
 		return _firstName + ' ' + _lastName;
 	}
 
-	string phone() {
+	string phone() const{
 		return _phone;
 	}
 

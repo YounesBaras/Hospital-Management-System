@@ -13,7 +13,7 @@ enum class enRole {Empty, Admin, Doctor, Receptionist, Pharmacist, Accountant};
 class User : public Person
 {
 public:
-	enum enMode {Empty, Update };
+	enum enMode {EmptyMode, UpdateMode , AddNewMode};
 private:
 	enMode _mode;
 	enRole _role;
@@ -58,8 +58,16 @@ public:
 		return _markToDelete;
 	}
 
+	enMode mode() const{
+		return _mode;
+	}
+
+	void setMode(enMode mode) {
+		_mode = mode;
+	}
+
 	bool isEmpty(){
-		return (_mode == Empty);
+		return (_mode == EmptyMode);
 	}
 
 	

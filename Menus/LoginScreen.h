@@ -1,6 +1,5 @@
 #pragma once
 #include <iostream>
-#include "../Classes/User.h"
 #include "..\Managers\UsersManager.h"
 #include "ScreenHeader.h"
 #include "..\global.h"
