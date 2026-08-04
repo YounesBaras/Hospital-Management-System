@@ -13,6 +13,7 @@ class EmployeesMenu : protected ScreenHeader {
 		ViewEmployee,
 		UpdateEmployee,
 		DeleteEmployee,
+		ManageUserAccounts,
 		Back
 	};
 
@@ -25,7 +26,8 @@ class EmployeesMenu : protected ScreenHeader {
 		cout << "\t\t\t\t\t   [3] View Employee\n";
 		cout << "\t\t\t\t\t   [4] Update Employee\n";
 		cout << "\t\t\t\t\t   [5] Delete Employee\n";
-		cout << "\t\t\t\t\t   [6] Back\n";
+		cout << "\t\t\t\t\t   [6] Manage User Accounts\n";
+		cout << "\t\t\t\t\t   [7] Back\n";
 		cout << "\t\t\t\t\t======================================\n";
 	}
 
@@ -49,9 +51,13 @@ class EmployeesMenu : protected ScreenHeader {
 		cout << "Delete Employee screen will be here...\n";
 	}
 
+	static void _showManageUserAccountsScreen() {
+		cout << "Manage User Accounts Screen will be here...\n";
+	}
+
 	static enEmployeesMenuOptions _readMenuOption() {
-		cout << "\t\t\t\t\tChoose [1-6]: ";
-		return (enEmployeesMenuOptions)InputValidate::readShortNumberBetween(1, 6);
+		cout << "\t\t\t\t\tChoose [1-7]: ";
+		return (enEmployeesMenuOptions)InputValidate::readShortNumberBetween(1, 7);
 	}
 
 	static void _performEmployeesMenuOption(const enEmployeesMenuOptions& option) {
@@ -79,7 +85,12 @@ class EmployeesMenu : protected ScreenHeader {
 		case enEmployeesMenuOptions::DeleteEmployee:
 			_showDeleteEmployeeScreen();
 			break;
+
+		case enEmployeesMenuOptions::ManageUserAccounts:
+			_showManageUserAccountsScreen();
+			break;
 		}
+		
 	}
 
 public:
