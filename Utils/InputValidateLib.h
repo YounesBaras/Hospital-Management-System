@@ -105,4 +105,14 @@ namespace InputValidate {
 		return text;
 	}
 
+	char readChar(string errorMessage = "Invalid Char, try again: ") {
+		char c;
+		while (!(cin >> c)) {
+			cin.clear();
+			cin.ignore(numeric_limits<streamsize>::max(), '\n');
+			cout << errorMessage;
+		}
+		return c;
+	}
+
 }

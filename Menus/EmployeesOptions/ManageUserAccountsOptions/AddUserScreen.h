@@ -11,6 +11,17 @@ using namespace std;
 class AddUserScreen : protected ScreenHeader
 {
 private:
+    static void _printUserInfo(User& user) {
+        cout << "\n\t\t\t\t\t\tUser Info\n";
+        cout << "\t\t\t\t\t-----------------------------";
+        cout << "\n\t\t\t\t\tId       : " << user.id();
+        cout << "\n\t\t\t\t\tFull Name: " << user.fullName();
+        cout << "\n\t\t\t\t\tPhone    : " << user.phone();
+        cout << "\n\t\t\t\t\tUsername : " << user.username();
+        cout << "\n\t\t\t\t\tPassword : " << user.password();
+        cout << "\n\t\t\t\t\tRole     : " << user.roleAsString();
+        cout << "\n\t\t\t\t\t-----------------------------\n";
+    }
 
     static string _readUsername()
     {
@@ -100,6 +111,13 @@ private:
         return user;
     }
 
+    static bool _isSure() {
+        char answer = 'n';
+        cout << "\t\t\t\t\tAre you sure you want to add this? (y/n)? ";
+        answer = InputValidate::readChar();
+
+        return (answer == 'y' || answer == 'Y');
+    }
 public:
 
     static void showAddUserScreen()
@@ -107,17 +125,19 @@ public:
         drawScreenHeader("   Add New User");
 
         User user = _readUserInfo();
+        _printUserInfo(user);
 
-        UsersManager::enSaveResult svResult = UsersManager::save(user);
+        if (_isSure()) {
+            UsersManager::enSaveResult svResult = UsersManager::save(user);
 
-        switch (svResult) {
-        case UsersManager::enSaveResult::FailedUserExists:
-            cout << "\n\t\t\t\t\tSave Failed, User is already exists\n";
-            break;
-        case UsersManager::enSaveResult::Succeeded:
-            cout << "\n\t\t\t\t\tSave Succeeded!\n";
-            break;
+            switch (svResult) {
+            case UsersManager::enSaveResult::FailedUserExists:
+                cout << "\n\t\t\t\t\tSave Failed, User is already exists\n";
+                break;
+            case UsersManager::enSaveResult::Succeeded:
+                cout << "\n\t\t\t\t\tSave Succeeded!\n";
+                break;
+            }
         }
-        
     }
 };

@@ -11,7 +11,7 @@ namespace StringLib {
 
 		vector <string> vStrings;
 
-		short pos;
+		size_t pos;
 		string sWord = "";
 
 		while ((pos = text.find(delim)) != string::npos) {

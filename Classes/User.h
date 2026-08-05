@@ -38,6 +38,15 @@ public:
 		return _role;
 	}
 
+	string roleAsString() {
+		string arr[6] = { "Empty", "Admin", "Doctor", "Receptionist", "Pharmacist", "Accountant" };
+		return arr[(short)_role];
+	}
+
+	void setRole(enRole role) {
+		_role = role;
+	}
+
 	string username() const {
 		return _username;
 	}
@@ -64,10 +73,6 @@ public:
 
 	void setMode(enMode mode) {
 		_mode = mode;
-	}
-
-	void setRole(enRole role) {
-		_role = role;
 	}
 
 	bool isEmpty(){

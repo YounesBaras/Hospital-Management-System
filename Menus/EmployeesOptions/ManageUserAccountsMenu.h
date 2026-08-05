@@ -5,6 +5,7 @@
 #include "..\..\Utils\InputValidateLib.h"
 
 #include "ManageUserAccountsOptions/AddUserScreen.h"
+#include "ManageUserAccountsOptions/UpdateUserScreen.h"
 
 using namespace std;
 
@@ -41,7 +42,7 @@ class ManageUserAccountsMenu : protected ScreenHeader
 
 	static void _showUpdateUserScreen()
 	{
-		cout << "Update User Screen will be here...\n";
+		UpdateUserScreen::showUpdateUserScreen();
 	}
 
 	static void _showDeleteUserScreen()
