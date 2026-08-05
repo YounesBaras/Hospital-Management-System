@@ -174,5 +174,16 @@ public:
 		return User(User::AddNewMode, _getFirstAvaiableId(), "", "", "", (enRole::Empty), "", "");
 	}
 
+	static void deleteUser(string username) {
+		vector <User> vUsers = _loadUsersFromFile();
+
+		for (User& u : vUsers) {
+			if (u.username() == username) {
+				u.setMarkToDelete(true);
+				break;
+			}
+		}
+		_overwriteUsersInFile(vUsers);
+	}
 };
 

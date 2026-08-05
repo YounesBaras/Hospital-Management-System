@@ -125,6 +125,9 @@
     <ClInclude Include="Menus\EmployeesOptions\ManageUserAccountsOptions\UpdateUserScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Menus\EmployeesOptions\ManageUserAccountsOptions\DeleteUserScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />

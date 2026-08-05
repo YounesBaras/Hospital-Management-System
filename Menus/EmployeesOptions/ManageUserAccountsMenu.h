@@ -6,6 +6,7 @@
 
 #include "ManageUserAccountsOptions/AddUserScreen.h"
 #include "ManageUserAccountsOptions/UpdateUserScreen.h"
+#include "ManageUserAccountsOptions/DeleteUserScreen.h"
 
 using namespace std;
 
@@ -47,7 +48,7 @@ class ManageUserAccountsMenu : protected ScreenHeader
 
 	static void _showDeleteUserScreen()
 	{
-		cout << "Delete User Screen will be here...\n";
+		DeleteUserScreen::showDeleteUserScreen();
 	}
 
 	static void _showViewUsersScreen()

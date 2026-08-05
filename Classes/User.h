@@ -67,6 +67,10 @@ public:
 		return _markToDelete;
 	}
 
+	void setMarkToDelete(bool markToDelete) {
+		_markToDelete = markToDelete;
+	}
+
 	enMode mode() const{
 		return _mode;
 	}
