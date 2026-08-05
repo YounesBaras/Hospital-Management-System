@@ -116,6 +116,12 @@
     <ClInclude Include="Managers\UsersManager.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Menus\EmployeesOptions\ManageUserAccountsMenu.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\EmployeesOptions\ManageUserAccountsOptions\AddUserScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />

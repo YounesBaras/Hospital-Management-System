@@ -3,6 +3,8 @@
 #include "ScreenHeader.h"
 #include "..\Utils\InputValidateLib.h"
 
+#include "EmployeesOptions/ManageUserAccountsMenu.h"
+
 using namespace std;
 
 class EmployeesMenu : protected ScreenHeader {
@@ -52,7 +54,7 @@ class EmployeesMenu : protected ScreenHeader {
 	}
 
 	static void _showManageUserAccountsScreen() {
-		cout << "Manage User Accounts Screen will be here...\n";
+		ManageUserAccountsMenu::showManageUserAccountsMenu();
 	}
 
 	static enEmployeesMenuOptions _readMenuOption() {

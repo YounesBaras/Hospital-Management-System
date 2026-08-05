@@ -149,6 +149,8 @@
     <ClInclude Include="Menus\DoctorManagementMenu.h" />
     <ClInclude Include="Menus\DoctorMenu.h" />
     <ClInclude Include="Menus\EmployeesMenu.h" />
+    <ClInclude Include="Menus\EmployeesOptions\ManageUserAccountsMenu.h" />
+    <ClInclude Include="Menus\EmployeesOptions\ManageUserAccountsOptions\AddUserScreen.h" />
     <ClInclude Include="Menus\LaboratoryMenu.h" />
     <ClInclude Include="Menus\LoginScreen.h" />
     <ClInclude Include="Menus\MainMenu.h" />

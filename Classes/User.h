@@ -66,6 +66,10 @@ public:
 		_mode = mode;
 	}
 
+	void setRole(enRole role) {
+		_role = role;
+	}
+
 	bool isEmpty(){
 		return (_mode == EmptyMode);
 	}

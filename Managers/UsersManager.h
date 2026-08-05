@@ -109,7 +109,7 @@ class UsersManager
 				maxId = u.id();
 		}
 
-		return maxId;
+		return maxId + 1;
 	}
 
 public:
