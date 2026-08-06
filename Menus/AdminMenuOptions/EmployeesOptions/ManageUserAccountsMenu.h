@@ -8,6 +8,7 @@
 #include "ManageUserAccountsOptions/UpdateUserScreen.h"
 #include "ManageUserAccountsOptions/DeleteUserScreen.h"
 #include "ManageUserAccountsOptions/ViewUsersScreen.h"
+#include "ManageUserAccountsOptions/ChangePasswordScreen.h"
 
 using namespace std;
 
@@ -59,7 +60,7 @@ class ManageUserAccountsMenu : protected ScreenHeader
 
 	static void _showChangePasswordScreen()
 	{
-		cout << "Change Password Screen will be here...\n";
+		ChangePasswordScreen::showChangePasswordScreen();
 	}
 
 	static enManageUserAccountsMenuOptions _readMenuOption()

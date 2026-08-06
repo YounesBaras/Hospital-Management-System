@@ -131,6 +131,9 @@
     <ClInclude Include="Menus\AdminMenuOptions\EmployeesOptions\ManageUserAccountsOptions\ViewUsersScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\EmployeesOptions\ManageUserAccountsOptions\ChangePasswordScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />
