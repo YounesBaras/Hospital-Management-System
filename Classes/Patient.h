@@ -1,11 +1,86 @@
 #pragma once
 #include <iostream>
+#include "Person.h"
 
 using namespace std;
 
-class Patient
+enum class BloodType { Empty, A_Pos, A_Neg, B_Pos, B_Neg, AB_Pos, AB_Neg, O_Pos, O_Neg };
+
+class Patient : public Person
 {
-	int _id;
-	string name;
+public:
+	enum enMode { EmptyMode, UpdateMode, AddNewMode };
+
+private:
+
+	enMode _mode;
+	short _age;
+	char _gender;
+	string _address;
+	BloodType _bloodType;
+
+	bool _markToDelete = false;
+
+public:
+
+	Patient(enMode mode,int id, string firstName, string lastName, string phone, short age,
+		char gender, string address, BloodType bloodType) :
+		Person(id, firstName, lastName, phone) {
+
+		_mode = mode;
+		_age = age;
+		_gender = gender;
+		_address = address;
+		_bloodType = bloodType;
+	}
+
+	enMode mode() const {
+		return _mode;
+	}
+
+	void setMode(enMode mode) {
+		_mode = mode;
+	}
+
+	short age() const {
+		return _age;
+	}
+
+	void setAge(short age) {
+		_age = age;
+	}
+
+	char gender() const {
+		return _gender;
+	}
+
+	void setGender(char gender) {
+		_gender = gender;
+	}
+
+	string address() const {
+		return _address;
+	}
+
+	void setAddress(string address) {
+		_address = address;
+	}
+
+	BloodType bloodType() const {
+		return _bloodType;
+	}
+
+	void setBloodType(BloodType bloodType) {
+		_bloodType = bloodType;
+	}
+
+	bool markToDelete()const {
+		return _markToDelete;
+	}
+
+	void setMarkToDelete(const bool& markToDelete) {
+		_markToDelete = markToDelete;
+	}
+
 };
 

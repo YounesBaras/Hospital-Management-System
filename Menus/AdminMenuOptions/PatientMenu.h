@@ -1,7 +1,7 @@
 #pragma once
 #include <iostream>
-#include "ScreenHeader.h"
-#include "..\Utils\InputValidateLib.h"
+#include "..\ScreenHeader.h"
+#include "..\..\Utils\InputValidateLib.h"
 
 using namespace std;
 
