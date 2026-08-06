@@ -1,12 +1,13 @@
 #pragma once
 
 #include <iostream>
-#include "..\ScreenHeader.h"
-#include "..\..\Utils\InputValidateLib.h"
+#include "..\..\ScreenHeader.h"
+#include "..\..\..\Utils\InputValidateLib.h"
 
 #include "ManageUserAccountsOptions/AddUserScreen.h"
 #include "ManageUserAccountsOptions/UpdateUserScreen.h"
 #include "ManageUserAccountsOptions/DeleteUserScreen.h"
+#include "ManageUserAccountsOptions/ViewUsersScreen.h"
 
 using namespace std;
 
@@ -53,7 +54,7 @@ class ManageUserAccountsMenu : protected ScreenHeader
 
 	static void _showViewUsersScreen()
 	{
-		cout << "View Users Screen will be here...\n";
+		ViewUsersScreen::showViewUsersScreen();
 	}
 
 	static void _showChangePasswordScreen()

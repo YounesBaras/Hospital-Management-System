@@ -34,11 +34,11 @@ public:
 		_password = password;
 	}
 
-	enRole role() {
+	enRole role() const{
 		return _role;
 	}
 
-	string roleAsString() {
+	string roleAsString() const{
 		string arr[6] = { "Empty", "Admin", "Doctor", "Receptionist", "Pharmacist", "Accountant" };
 		return arr[(short)_role];
 	}

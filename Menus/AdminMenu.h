@@ -3,15 +3,15 @@
 #include "ScreenHeader.h"
 #include "..\Utils\InputValidateLib.h"
 
-#include "AppointmentsMenu.h"
-#include "PatientMenu.h"
-#include "DoctorManagementMenu.h"
-#include "MedicalRecordsMenu.h"
-#include "LaboratoryMenu.h"
-#include "PharmacyMenu.h"
-#include "BillingMenu.h"
-#include "EmployeesMenu.h"
-#include "ReportsMenu.h"
+#include "AdminMenuOptions\AppointmentsMenu.h"
+#include "AdminMenuOptions\PatientMenu.h"
+#include "AdminMenuOptions\DoctorManagementMenu.h"
+#include "AdminMenuOptions\MedicalRecordsMenu.h"
+#include "AdminMenuOptions\LaboratoryMenu.h"
+#include "AdminMenuOptions\PharmacyMenu.h"
+#include "AdminMenuOptions\BillingMenu.h"
+#include "AdminMenuOptions\EmployeesMenu.h"
+#include "AdminMenuOptions\ReportsMenu.h"
 
 using namespace std;
 

@@ -185,5 +185,9 @@ public:
 		}
 		_overwriteUsersInFile(vUsers);
 	}
+
+	static vector <User> getUsersList() {
+		return _loadUsersFromFile();
+	}
 };
 
