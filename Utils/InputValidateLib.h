@@ -101,7 +101,7 @@ namespace InputValidate {
 	string readString(string message = "") {
 		string text;
 		cout << message;
-		cin >> text;
+		getline(cin >> ws, text);
 		return text;
 	}
 

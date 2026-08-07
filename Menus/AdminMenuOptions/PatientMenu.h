@@ -3,6 +3,9 @@
 #include "..\ScreenHeader.h"
 #include "..\..\Utils\InputValidateLib.h"
 
+#include "PatientMenuOptions/AddPatientScreen.h"
+#include "PatientMenuOptions/SearchPatientScreen.h"
+
 using namespace std;
 
 class PatientMenu : protected ScreenHeader
@@ -14,7 +17,7 @@ class PatientMenu : protected ScreenHeader
 		cout << "\t\t\t\t\t======================================\n";
 		cout << "\t\t\t\t\t   [1] Add Patient\n";
 		cout << "\t\t\t\t\t   [2] Search Patient\n";
-		cout << "\t\t\t\t\t   [3] View Patient\n";
+		cout << "\t\t\t\t\t   [3] View Patients\n";
 		cout << "\t\t\t\t\t   [4] Update Patient\n";
 		cout << "\t\t\t\t\t   [5] Delete Patient\n";
 		cout << "\t\t\t\t\t   [6] Back\n";
@@ -22,13 +25,13 @@ class PatientMenu : protected ScreenHeader
 	}
 
 	static void _showAddPatientScreen() {
-		cout << "Add patient screen will be here...\n";
+		AddPatientScreen::showAddPatientScreen();
 	}
 	static void _showSearchPatientScreen() {
-		cout << "Search patient screen will be here...\n";
+		SearchPatientScreen::showSearchPatientScreen();
 	}
-	static void _showViewPatientScreen() {
-		cout << "View patient screen will be here...\n";
+	static void _showViewPatientsScreen() {
+		cout << "View patients screen will be here...\n";
 	}
 	static void _showUpdatePatientScreen() {
 		cout << "Update patient screen will be here...\n";
@@ -52,7 +55,7 @@ class PatientMenu : protected ScreenHeader
 			_showSearchPatientScreen();
 			break;
 		case enPatientMenuOptions::View:
-			_showViewPatientScreen();
+			_showViewPatientsScreen();
 			break;
 		case enPatientMenuOptions::Update:
 			_showUpdatePatientScreen();

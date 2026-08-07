@@ -12,12 +12,11 @@ class PatientManager
 {
 	static string _convertPatientToDataLine(const Patient& patient, string seperator = "#//#") {
 		string line = "";
-		line += to_string((short)patient.mode());
 		line += to_string(patient.id()) + seperator;
 		line += patient.firstName() + seperator;
 		line += patient.lastName() + seperator;
 		line += patient.phone() + seperator;
-		line += to_string(patient.age());
+		line += to_string(patient.age()) + seperator;
 		line += patient.gender() + seperator;
 		line += patient.address() + seperator;
 		line += to_string((short)patient.bloodType());
@@ -101,7 +100,7 @@ class PatientManager
 		return Patient(Patient::EmptyMode, 0, "", "", "", 0, 'x', "", BloodType::Empty);
 	}
 
-	static int _getFirstAvaiableId() {
+	static int _getNextAvaiableId() {
 		const vector <Patient> vPatients = _loadPatientsFromFile();
 
 		int maxId = 0;
@@ -161,7 +160,7 @@ public:
 	}
 
 	static Patient getAddNewPatientObject() {
-		return Patient(Patient::AddNewMode, _getFirstAvaiableId(), "", "", "", 0, 'x', "", BloodType::Empty);
+		return Patient(Patient::AddNewMode, _getNextAvaiableId(), "", "", "", 0, 'x', "", BloodType::Empty);
 	}
 
 	static void deletePatient(const int& id) {

@@ -70,6 +70,11 @@ public:
 		return _bloodType;
 	}
 
+	string bloodTypeAsStrign() const {
+		string arr[9] = { "Empty","A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-" };
+		return arr[(short)_bloodType];
+	}
+
 	void setBloodType(BloodType bloodType) {
 		_bloodType = bloodType;
 	}
