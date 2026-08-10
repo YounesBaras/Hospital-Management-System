@@ -150,7 +150,9 @@
     <ClInclude Include="Menus\AdminMenuOptions\EmployeesOptions\ManageUserAccountsOptions\ChangePasswordScreen.h" />
     <ClInclude Include="Menus\AdminMenuOptions\EmployeesOptions\ManageUserAccountsOptions\ViewUsersScreen.h" />
     <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\AddPatientScreen.h" />
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\DeletePatientScreen.h" />
     <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\SearchPatientScreen.h" />
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\UpdatePatientScreen.h" />
     <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\ViewPatientsScreen.h" />
     <ClInclude Include="Menus\DoctorMenu.h" />
     <ClInclude Include="Menus\AdminMenuOptions\EmployeesMenu.h" />

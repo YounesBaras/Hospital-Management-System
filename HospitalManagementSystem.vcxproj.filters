@@ -143,6 +143,12 @@
     <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\ViewPatientsScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\UpdatePatientScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\DeletePatientScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />

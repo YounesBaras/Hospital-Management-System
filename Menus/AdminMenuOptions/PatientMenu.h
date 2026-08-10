@@ -6,6 +6,8 @@
 #include "PatientMenuOptions/AddPatientScreen.h"
 #include "PatientMenuOptions/SearchPatientScreen.h"
 #include "PatientMenuOptions/ViewPatientsScreen.h"
+#include "PatientMenuOptions/UpdatePatientScreen.h"
+#include "PatientMenuOptions/DeletePatientScreen.h"
 
 using namespace std;
 
@@ -35,10 +37,10 @@ class PatientMenu : protected ScreenHeader
 		ViewPatientsScreen::showViewPatientsScreen();
 	}
 	static void _showUpdatePatientScreen() {
-		cout << "Update patient screen will be here...\n";
+		UpdatePatientScreen::showUpdatePatientScreen();
 	}
 	static void _showDeletePatientScreen() {
-		cout << "Delete patient screen will be here...\n";
+		DeletePatientScreen::showDeletePatientScreen();
 	}
 
 	static enPatientMenuOptions _readMenuOption() {

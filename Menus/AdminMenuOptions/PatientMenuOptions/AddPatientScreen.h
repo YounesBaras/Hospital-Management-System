@@ -39,7 +39,7 @@ class AddPatientScreen : protected ScreenHeader {
 		patient.setPhone(InputValidate::readString());
 
 		cout << "\n\t\t\t\t\tEnter Patient Age: ";
-		patient.setAge(InputValidate::readShortNumberBetween(0, 200));
+		patient.setAge(InputValidate::readShortNumberBetween(0, 150));
 		
 		while (patient.gender() != 'm' && patient.gender() != 'f') {
 			cout << "\n\t\t\t\t\tEnter Gender (m/f): ";
