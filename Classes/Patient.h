@@ -54,6 +54,12 @@ public:
 		return _gender;
 	}
 
+	string genderAsString()const {
+		if (_gender == 'm')
+			return "Male";
+		return "Female";
+	}
+
 	void setGender(char gender) {
 		_gender = gender;
 	}
