@@ -83,7 +83,7 @@ class PatientManager
 		patient.setMode(Patient::UpdateMode);
 	}
 
-	static void _updatePatient(Patient& patient) {
+	static void _updatePatient(const Patient& patient) {
 		vector <Patient> vPatients = _loadPatientsFromFile();
 
 		for (Patient& p : vPatients) {

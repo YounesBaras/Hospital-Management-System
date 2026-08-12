@@ -149,6 +149,21 @@
     <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\DeletePatientScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\AddDoctorScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\SearchDoctorScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\ViewDoctorsScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\UpdateDoctorScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\DeleteDoctorScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />

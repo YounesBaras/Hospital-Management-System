@@ -147,6 +147,11 @@
     <ClInclude Include="Menus\AdminMenuOptions\AppointmentsMenu.h" />
     <ClInclude Include="Menus\AdminMenuOptions\BillingMenu.h" />
     <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenu.h" />
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\AddDoctorScreen.h" />
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\DeleteDoctorScreen.h" />
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\SearchDoctorScreen.h" />
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\UpdateDoctorScreen.h" />
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\ViewDoctorsScreen.h" />
     <ClInclude Include="Menus\AdminMenuOptions\EmployeesOptions\ManageUserAccountsOptions\ChangePasswordScreen.h" />
     <ClInclude Include="Menus\AdminMenuOptions\EmployeesOptions\ManageUserAccountsOptions\ViewUsersScreen.h" />
     <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\AddPatientScreen.h" />

@@ -1,7 +1,14 @@
 #pragma once
 #include <iostream>
-#include "ScreenHeader.h"
-#include "..\Utils\InputValidateLib.h"
+#include "..\ScreenHeader.h"
+#include "..\..\Utils\InputValidateLib.h"
+
+#include "DoctorManagementMenuOptions/AddDoctorScreen.h"
+#include "DoctorManagementMenuOptions/SearchDoctorScreen.h"
+#include "DoctorManagementMenuOptions/ViewDoctorsScreen.h"
+#include "DoctorManagementMenuOptions/UpdateDoctorScreen.h"
+#include "DoctorManagementMenuOptions/DeleteDoctorScreen.h"
+
 
 using namespace std;
 
@@ -21,19 +28,19 @@ class DoctorManagementMenu : protected ScreenHeader {
 	}
 
 	static void _showAddDoctorScreen() {
-		cout << "Add doctor screen will be here...\n";
+		AddDoctorScreen::showAddDoctorScreen();
 	}
 	static void _showSearchDoctorScreen() {
-		cout << "Search doctor screen will be here...\n";
+		SearchDoctorScreen::showSearchDoctorScreen();
 	}
 	static void _showViewDoctorScreen() {
-		cout << "View doctor screen will be here...\n";
+		ViewDoctorsScreen::showViewDoctorsScreen();
 	}
 	static void _showUpdateDoctorScreen() {
-		cout << "Update doctor screen will be here...\n";
+		UpdateDoctorScreen::showUpdateDoctorScreen();
 	}
 	static void _showDeleteDoctorScreen() {
-		cout << "Delete doctor screen will be here...\n";
+		DeleteDoctorScreen::showDeleteDoctorScreen();
 	}
 
 	static enDoctorManagementMenuOptions _readMenuOption() {
