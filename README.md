@@ -4,9 +4,11 @@ A simple hospital management system built with C++ as part of my programming lea
 
 ## Status
 
-**In Development**
+**Paused**
 
-The project is still under development, and more features and improvements will be added over time.
+This project is currently paused while I focus on learning new C++ concepts and applying them to new projects.
+
+The project may be continued and improved in the future.
 
 ## Screenshots
 
