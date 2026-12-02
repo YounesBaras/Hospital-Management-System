@@ -1,7 +1,13 @@
 #pragma once
 #include <iostream>
-#include "ScreenHeader.h"
-#include "..\Utils\InputValidateLib.h"
+#include "..\ScreenHeader.h"
+#include "..\..\Utils\InputValidateLib.h"
+
+#include "PatientMenuOptions/AddPatientScreen.h"
+#include "PatientMenuOptions/SearchPatientScreen.h"
+#include "PatientMenuOptions/ViewPatientsScreen.h"
+#include "PatientMenuOptions/UpdatePatientScreen.h"
+#include "PatientMenuOptions/DeletePatientScreen.h"
 
 using namespace std;
 
@@ -14,7 +20,7 @@ class PatientMenu : protected ScreenHeader
 		cout << "\t\t\t\t\t======================================\n";
 		cout << "\t\t\t\t\t   [1] Add Patient\n";
 		cout << "\t\t\t\t\t   [2] Search Patient\n";
-		cout << "\t\t\t\t\t   [3] View Patient\n";
+		cout << "\t\t\t\t\t   [3] View Patients\n";
 		cout << "\t\t\t\t\t   [4] Update Patient\n";
 		cout << "\t\t\t\t\t   [5] Delete Patient\n";
 		cout << "\t\t\t\t\t   [6] Back\n";
@@ -22,19 +28,19 @@ class PatientMenu : protected ScreenHeader
 	}
 
 	static void _showAddPatientScreen() {
-		cout << "Add patient screen will be here...\n";
+		AddPatientScreen::showAddPatientScreen();
 	}
 	static void _showSearchPatientScreen() {
-		cout << "Search patient screen will be here...\n";
+		SearchPatientScreen::showSearchPatientScreen();
 	}
-	static void _showViewPatientScreen() {
-		cout << "View patient screen will be here...\n";
+	static void _showViewPatientsScreen() {
+		ViewPatientsScreen::showViewPatientsScreen();
 	}
 	static void _showUpdatePatientScreen() {
-		cout << "Update patient screen will be here...\n";
+		UpdatePatientScreen::showUpdatePatientScreen();
 	}
 	static void _showDeletePatientScreen() {
-		cout << "Delete patient screen will be here...\n";
+		DeletePatientScreen::showDeletePatientScreen();
 	}
 
 	static enPatientMenuOptions _readMenuOption() {
@@ -52,7 +58,7 @@ class PatientMenu : protected ScreenHeader
 			_showSearchPatientScreen();
 			break;
 		case enPatientMenuOptions::View:
-			_showViewPatientScreen();
+			_showViewPatientsScreen();
 			break;
 		case enPatientMenuOptions::Update:
 			_showUpdatePatientScreen();

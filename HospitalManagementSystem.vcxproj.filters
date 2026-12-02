@@ -134,6 +134,36 @@
     <ClInclude Include="Menus\AdminMenuOptions\EmployeesOptions\ManageUserAccountsOptions\ChangePasswordScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\AddPatientScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\SearchPatientScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\ViewPatientsScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\UpdatePatientScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\PatientMenuOptions\DeletePatientScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\AddDoctorScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\SearchDoctorScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\ViewDoctorsScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\UpdateDoctorScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus\AdminMenuOptions\DoctorManagementMenuOptions\DeleteDoctorScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="Database\doctors.txt" />
